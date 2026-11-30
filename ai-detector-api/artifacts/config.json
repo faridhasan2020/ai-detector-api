@@ -1,0 +1,27 @@
+{
+  "checkpoint": "distilbert-base-uncased",
+  "max_len": 512,
+  "dropout": 0.3,
+  "num_classes": 2,
+  "label_map": {
+    "0": "HUMAN",
+    "1": "AI"
+  },
+  "batch_size": 16,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "split": "stratified 70/15/15 after de-duplication",
+  "n_train": 30886,
+  "n_val": 6618,
+  "n_test": 6619,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3"
+  }
+}

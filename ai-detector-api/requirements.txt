@@ -1,0 +1,7 @@
+fastapi[standard]
+torch
+transformers
+pydantic>=2
+# only needed for tests/test_api.py
+pytest
+httpx
