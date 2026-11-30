@@ -1,12 +1,12 @@
 # Project 08 - AI Text Detector: Submission
 
-**GitHub repository:** <https://github.com/faridhasan2020/ai-detector-api
+**GitHub repository:** https://github.com/faridhasan2020/ai-detector-api
 
 **Trained model artifacts:** `<Git LFS in repo / Hugging Face / Drive link + instructions: place bert_ai_detector.pt, config.json, tokenizer/ in artifacts/>`
 
 **Model:** DistilBERT (`distilbert-base-uncased`), fully fine-tuned, max length 512
 **Dataset:** DAIGT Proper Train Dataset - `train_drcat_04.csv` (thedrcat, Kaggle)
-**Test accuracy:** `<99.53%>`  |  **Test F1 (AI class):** `<99.28`
+**Test accuracy:** `99.53%`  |  **Test F1 (AI class):** `99.28`
 
 ## API endpoints
 - `GET /` - API name and description
